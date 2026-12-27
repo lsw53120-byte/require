@@ -146,7 +146,7 @@ applyDestination=function(){difficultyDestination();const tier=Math.min(journey,
  if(p.mode==='compose'){const pool=['가','다','마','바','나'];p.tiles=[...(p.tiles||Array.from(p.answer))];for(const candidate of pool){if(p.tiles.length>=3+tier)break;if(!p.tiles.includes(candidate)&&!p.answer.includes(candidate))p.tiles.push(candidate)}}
  });worldChip.textContent+=' · 난이도 '+(tier+1)};
 applyDestination();
-</script><script src="hangul_voice/extra_questions.js"></script><script>
+</script><script src="scripts/extra_questions.js"></script><script>
 // 한 나라에서는 각 미션을 한 번씩 무작위 순서로 출제합니다.
 function shuffleMissions(){
   const region=journey%destinations.length;
